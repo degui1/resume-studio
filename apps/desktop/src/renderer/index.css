@@ -1,0 +1,56 @@
+:root {
+  color: #1f2933;
+  background: #f7f8fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  min-width: 0;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(22, 97, 90, 0.08), rgba(247, 248, 250, 0) 260px),
+    #f7f8fa;
+}
+
+.app-container {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.workspace-panel {
+  border: 1px solid #d9e2ec;
+  overflow: hidden;
+}
+
+.workspace-content {
+  padding: 32px;
+}
+
+.check-icon {
+  min-width: 40px;
+}
+
+@media (max-width: 600px) {
+  .app-container {
+    padding-top: 28px;
+    padding-bottom: 28px;
+  }
+
+  .workspace-content {
+    padding: 24px;
+  }
+}

@@ -1,0 +1,21 @@
+node_modules/
+dist/
+dist-electron/
+.vite/
+*.tsbuildinfo
+
+# Local/private resume data must stay outside the public repository.
+data/
+private/
+exports/
+published/
+*.real.json
+resume.pt.json
+resume.en.json
+
+# Environment and OS noise.
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store
